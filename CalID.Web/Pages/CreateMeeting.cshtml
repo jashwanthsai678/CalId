@@ -1,0 +1,11 @@
+﻿@page
+@model CreateMeetingModel
+
+<h2>Create Meeting Type</h2>
+
+<form method="post">
+    <input asp-for="Name" placeholder="Name" />
+    <input asp-for="Duration" placeholder="Duration (mins)" />
+    <input asp-for="Buffer" placeholder="Buffer (mins)" />
+    <button type="submit">Create</button>
+</form>

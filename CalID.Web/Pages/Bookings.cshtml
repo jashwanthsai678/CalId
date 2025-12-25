@@ -1,0 +1,20 @@
+﻿@page
+@model BookingsModel
+
+<h2>Bookings</h2>
+
+<table border="1">
+    <tr>
+        <th>Email</th>
+        <th>Start</th>
+        <th>End</th>
+    </tr>
+    @foreach (var b in Model.Bookings)
+    {
+        <tr>
+            <td>@b.VisitorEmail</td>
+            <td>@b.StartTime</td>
+            <td>@b.EndTime</td>
+        </tr>
+    }
+</table>
